@@ -1,0 +1,8 @@
+name: processes
+title: AeroGear Processes
+version: 'latest'
+start_ROOT: ROOT:index.adoc
+nav:
+- modules/ROOT/nav.adoc
+- modules/docs/nav.adoc
+
