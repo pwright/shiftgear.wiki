@@ -1,0 +1,2 @@
+Welcome to the shiftgear wiki!
+See link:modules/ROOT/nav.adoc[]
