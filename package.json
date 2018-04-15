@@ -47,5 +47,8 @@
     "typeface-roboto-mono": "^0.0.44",
     "vinyl-buffer": "^1.0.0",
     "vinyl-fs": "^2.4.4"
+  },
+  "dependencies": {
+    "@antora/site-generator-default": "^1.0.0"
   }
 }
