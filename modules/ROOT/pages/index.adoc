@@ -1,4 +1,0 @@
-= ShiftGear
-
-image::aerogear_logo_200px.png[]
-
